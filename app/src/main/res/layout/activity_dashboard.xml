@@ -1,5 +1,3 @@
-
-
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
@@ -42,14 +40,14 @@
             android:id="@+id/browserButton"
             android:layout_width="match_parent"
             android:layout_height="60dp"
-            android:text="🌐  Web Browser"
+            android:text="Web Browser"
             android:backgroundTint="#1769FF"/>
 
         <Button
             android:id="@+id/toolsButton"
             android:layout_width="match_parent"
             android:layout_height="60dp"
-            android:text="🧰  Web Tools"
+            android:text="Web Tools"
             android:layout_marginTop="12dp"
             android:backgroundTint="#172B4D"/>
 
@@ -57,7 +55,7 @@
             android:id="@+id/bookmarksButton"
             android:layout_width="match_parent"
             android:layout_height="60dp"
-            android:text="🔖  Bookmarks"
+            android:text="Bookmarks"
             android:layout_marginTop="12dp"
             android:backgroundTint="#172B4D"/>
 
@@ -65,7 +63,7 @@
             android:id="@+id/downloadsButton"
             android:layout_width="match_parent"
             android:layout_height="60dp"
-            android:text="⬇  Downloads"
+            android:text="Downloads"
             android:layout_marginTop="12dp"
             android:backgroundTint="#172B4D"/>
 
@@ -73,7 +71,7 @@
             android:id="@+id/settingsButton"
             android:layout_width="match_parent"
             android:layout_height="60dp"
-            android:text="⚙  Settings"
+            android:text="Settings"
             android:layout_marginTop="12dp"
             android:backgroundTint="#172B4D"/>
 
