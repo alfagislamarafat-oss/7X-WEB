@@ -1,9 +1,9 @@
-
 package com.sevenx.web
 
 import android.app.Activity
 import android.os.Bundle
 import android.view.ViewGroup
+import android.view.inputmethod.EditorInfo
 import android.webkit.WebView
 import android.webkit.WebViewClient
 import android.webkit.WebChromeClient
@@ -20,16 +20,16 @@ class BrowserActivity : Activity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
-        val layout = LinearLayout(this).apply {
-            orientation = LinearLayout.VERTICAL
-            setPadding(12, 12, 12, 12)
-        }
+        val layout = LinearLayout(this)
+        layout.orientation = LinearLayout.VERTICAL
+        layout.setPadding(12, 12, 12, 12)
 
         val controls = LinearLayout(this)
 
         addressBar = EditText(this).apply {
             hint = "Enter website or search"
-            singleLine = true
+            maxLines = 1
+            imeOptions = EditorInfo.IME_ACTION_GO
         }
 
         val goButton = Button(this).apply {
@@ -38,8 +38,13 @@ class BrowserActivity : Activity() {
 
         controls.addView(
             addressBar,
-            LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f)
+            LinearLayout.LayoutParams(
+                0,
+                ViewGroup.LayoutParams.WRAP_CONTENT,
+                1f
+            )
         )
+
         controls.addView(goButton)
 
         webView = WebView(this).apply {
@@ -50,6 +55,7 @@ class BrowserActivity : Activity() {
         }
 
         layout.addView(controls)
+
         layout.addView(
             webView,
             LinearLayout.LayoutParams(
@@ -65,9 +71,13 @@ class BrowserActivity : Activity() {
             openWebsite()
         }
 
-        addressBar.setOnEditorActionListener { _, _, _ ->
-            openWebsite()
-            true
+        addressBar.setOnEditorActionListener { _, actionId, _ ->
+            if (actionId == EditorInfo.IME_ACTION_GO) {
+                openWebsite()
+                true
+            } else {
+                false
+            }
         }
 
         webView.loadUrl("https://www.google.com")
@@ -81,8 +91,10 @@ class BrowserActivity : Activity() {
             return
         }
 
-        val url = if (text.startsWith("http://") ||
-            text.startsWith("https://")) {
+        val url = if (
+            text.startsWith("http://") ||
+            text.startsWith("https://")
+        ) {
             text
         } else if (text.contains(".") && !text.contains(" ")) {
             "https://$text"
