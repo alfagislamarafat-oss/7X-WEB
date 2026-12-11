@@ -10,6 +10,10 @@
         android:usesCleartextTraffic="false">
 
         <activity
+            android:name=".BrowserActivity"
+            android:exported="false" />
+
+        <activity
             android:name=".DashboardActivity"
             android:exported="false" />
 
