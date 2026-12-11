@@ -2,6 +2,7 @@ package com.sevenx.web
 
 import android.app.Activity
 import android.os.Bundle
+import android.content.Intent
 import android.widget.Button
 import android.widget.Toast
 
@@ -12,8 +13,13 @@ class DashboardActivity : Activity() {
 
         setContentView(R.layout.activity_dashboard)
 
+        findViewById<Button>(R.id.browserButton).setOnClickListener {
+            startActivity(
+                Intent(this, BrowserActivity::class.java)
+            )
+        }
+
         val buttons = listOf(
-            R.id.browserButton to "Browser",
             R.id.toolsButton to "Web Tools",
             R.id.bookmarksButton to "Bookmarks",
             R.id.downloadsButton to "Downloads",
