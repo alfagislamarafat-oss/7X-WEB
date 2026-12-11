@@ -1,1 +1,11 @@
 
+<resources>
+    <string name="app_name">7X WEB</string>
+    <string name="home_title">7X WEB</string>
+    <string name="home_subtitle">Your Web Experience</string>
+    <string name="browser">Browser</string>
+    <string name="web_tools">Web Tools</string>
+    <string name="bookmarks">Bookmarks</string>
+    <string name="downloads">Downloads</string>
+    <string name="settings">Settings</string>
+</resources>
