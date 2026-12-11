@@ -25,15 +25,13 @@ class MainActivity : Activity() {
             if (userEmail.isEmpty() || userPassword.isEmpty()) {
                 Toast.makeText(
                     this,
-                    "Please enter email and password",
+                    "Email and password required",
                     Toast.LENGTH_SHORT
                 ).show()
             } else {
-                Toast.makeText(
-                    this,
-                    "Login system setup is pending",
-                    Toast.LENGTH_SHORT
-                ).show()
+                startActivity(
+                    Intent(this, DashboardActivity::class.java)
+                )
             }
         }
     }
