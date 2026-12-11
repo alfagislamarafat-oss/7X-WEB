@@ -1,1 +1,81 @@
 
+
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#080D19">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="7X WEB"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#3185FF"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Your Web Experience"
+            android:textSize="14sp"
+            android:textColor="#AAB8D0"
+            android:layout_marginTop="5dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Explore Tools"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="35dp"
+            android:layout_marginBottom="15dp"/>
+
+        <Button
+            android:id="@+id/browserButton"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="🌐  Web Browser"
+            android:backgroundTint="#1769FF"/>
+
+        <Button
+            android:id="@+id/toolsButton"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="🧰  Web Tools"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#172B4D"/>
+
+        <Button
+            android:id="@+id/bookmarksButton"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="🔖  Bookmarks"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#172B4D"/>
+
+        <Button
+            android:id="@+id/downloadsButton"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="⬇  Downloads"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#172B4D"/>
+
+        <Button
+            android:id="@+id/settingsButton"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="⚙  Settings"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#172B4D"/>
+
+    </LinearLayout>
+</ScrollView>
